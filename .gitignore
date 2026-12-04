@@ -1,0 +1,10 @@
+# Згенеровані сертифікати та закриті ключі (створюються скриптом certs/generate_certs.sh)
+certs/*.crt
+certs/*.key
+certs/*.csr
+certs/*.srl
+certs/*.cnf
+
+# Збірка
+/bin/
+*.exe
